@@ -18,7 +18,7 @@
 
   <link name="ur_adapter">
     <visual>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="-0.0093 0 0" rpy="0 0 -1.5708"/>
       <geometry>
         <mesh filename="package://xela_ah_r2c_bringup/mesh/ur_adapter.stl" scale="0.001 0.001 0.001"/>
       </geometry>
@@ -48,8 +48,8 @@
     palm="$(arg palm)"
     taxels="$(arg taxels)"
     sensor_collision="$(arg sensor_collision)"
-    x="0.0" y="0.009300" z="${0.095+0.0065}"
-    rx="0.0" ry="0.0" rz="90.0"
+    x="0.0" y="0.0" z="${0.095+0.0065}"
+    rx="0.0" ry="0.0" rz="0.0"
      />
 
 </robot>
